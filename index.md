@@ -3,7 +3,6 @@ layout: default
 title: placeholder
 permalink: /
 ---
-<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -78,10 +77,10 @@ permalink: /
 				</div>
 			</div>
 		</div>
-	</section>
+	<!-- /section -->
 	
     <!-- Overview Section -->
-    <section id="overview" class="py-5 bg-light">
+    <!-- section id="overview" class="py-5 bg-light" -->
         <div class="container">
             <div class="row">
                 <div class="col-lg-12 mx-auto">
@@ -161,10 +160,10 @@ permalink: /
 					</div>
             </div>
         </div>
-    </section>
+    <!-- /section -->
 
     <!-- Architecture Section -->
-    <section id="arch" class="py-5">
+    <!-- section id="arch" class="py-5" -->
         <div class="container">
             <div class="row">
                 <div class="col-lg-12 mx-auto">
@@ -376,10 +375,10 @@ permalink: /
                 </div>
             </div>
         </div>
-    </section>
+    <!-- /section -->
 	
     <!-- Automation Section -->
-    <section id="automation" class="py-5 bg-light">
+    <!-- section id="automation" class="py-5 bg-light" -->
         <div class="container">
             <div class="row">
                 <div class="col-lg-12 mx-auto">
@@ -524,10 +523,10 @@ permalink: /
                 </div>
             </div>
         </div>
-    </section>
+    <!-- /section -->
 
     <!-- Ops Section -->
-    <section id="ops" class="py-5">
+    <!-- section id="ops" class="py-5" -->
         <div class="container">
             <div class="row">
                 <div class="col-lg-12 mx-auto">
@@ -537,10 +536,10 @@ permalink: /
                 </div>
             </div>
         </div>
-    </section>
+    <!-- /section -->
 	
 	<!-- Compliance Section -->
-    <section id="compliance" class="py-5 bg-light">
+    <!-- section id="compliance" class="py-5 bg-light" -->
 		<div class="container">
             <div class="row">
                 <div class="col-lg-12 mx-auto">
@@ -552,10 +551,10 @@ permalink: /
                 </div>
             </div>
         </div>
-    </section>
+    <!-- /section -->
 	
 	<!-- Leadership Section -->
-    <section id="leadership" class="py-5">
+    <!-- section id="leadership" class="py-5" -->
         <div class="container">
             <div class="row">
                 <div class="col-lg-12 mx-auto">
@@ -622,10 +621,10 @@ permalink: /
 			</div>
 			
         </div>
-    </section>
+    <!-- /section -->
 	
 	<!-- General Section -->
-    <section id="general" class="py-5 bg-light">
+    <!-- section id="general" class="py-5 bg-light" -->
         <div class="container">
             <div class="row">
                 <div class="col-lg-12 mx-auto">
@@ -651,10 +650,10 @@ permalink: /
             </div>
 			
         </div>
-    </section>
+    <!-- /section -->
 	
 	<!-- Memberships Section -->
-    <section id="memberships" class="py-5">
+    <!-- section id="memberships" class="py-5" -->
         <div class="container">
             <div class="row">
                 <div class="col-lg-12 mx-auto">
@@ -855,7 +854,7 @@ permalink: /
 				</div>
             </div>
         </div>
-    </section>
+    <!-- /section -->
 	
 </body>
 </html>
