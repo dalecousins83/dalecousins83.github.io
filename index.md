@@ -23,7 +23,7 @@ permalink: /
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
         <div class="container">
 			<!-- <img src="dc_icon.png" alt="Logo" width="30" height="30" class="d-inline-block align-top mr-2"> -->
-            <a class="navbar-brand" href="https://dalecousins.info">Dale Cousins</a>
+            <a class="navbar-brand" href="https://dalecousins83.github.io">Dale Cousins</a>
             <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
