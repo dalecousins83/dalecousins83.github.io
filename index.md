@@ -560,11 +560,11 @@ permalink: /
                     <p class="text-center">I believe in leading by example and learning through sharing knowledge. I have been fortunate enough to lead a number of teams, both small and large, and have found that by building relationships with team members on a personal-level I have been able to help colleagues to develop, and also to improve myself. I pride myself on my ability to communicate clearly and effectively, taking complex requirements and making them understandable and achievable.</p>
 					<br>
 					
-                    <h4 class="text-center mb-4">Mentoring</h2>
+                    <h4 class="text-center mb-4">Mentoring</h4>
 					<p class="text-center">I have mentored a number of team members in many roles, helping to develop on-the-job skills as well as  developing skills to earn them promotions and preparation for vendor/industry certification exams. I am also currently enrolled in the Adelaide University mentoring scheme and offer my skills and experience to both undergraduate and postgraduate students.</p>
 					<br>
 					
-                    <h4 class="text-center mb-4">Training Delivered</h2>
+                    <h4 class="text-center mb-4">Training Delivered</h4>
 					<p class="text-center">More recently I have also had the opportunity to deliver both formal and informal training to colleagues, clients and partners. This is something that I particularly enjoy as I've always found that explaining complex technical matters to people with little or no prior knowledge adds depth to my own understanding.</p>
                 </div>
             </div>
