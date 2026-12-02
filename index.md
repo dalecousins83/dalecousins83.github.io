@@ -1,5 +1,5 @@
 ---
 layout: default
-title: De-central
+title: placeholder
 permalink: /
 ---
