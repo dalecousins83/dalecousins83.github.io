@@ -848,6 +848,3 @@ permalink: /
             </div>
         </div>
     <!-- /section -->
-	
-</body>
-</html>
