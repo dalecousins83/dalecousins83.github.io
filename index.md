@@ -17,10 +17,6 @@ permalink: /
     <!-- Your custom CSS and JavaScript -->
     <link rel="stylesheet" href="styles.css">
     <script src="script.js"></script>
-    <style>
-        /* Custom styles */
-        /* Add your custom styles here */
-    </style>
 </head>
 <body>
     <!-- Navigation Bar -->
