@@ -545,9 +545,6 @@ permalink: /
                 <div class="col-lg-12 mx-auto">
                     <h2 class="text-center mb-4">Compliance, Security and Risk Management</h2>
                     <p class="text-center">During my career I have gained experience in a number of regulated industries and have been responsible for technical leadership of compliance with regulations from independent authorities. As part of these responsibilities I have developed change control & approval processes, built security baselines, recorded and documented proof of compliance, and led architecture groups to propose infrastructure security improvements that have reduced organisational risk significantly.</p>
-                    <div class="text-center">
-                        <img src="https://via.placeholder.com/400" alt="Placeholder Image" class="img-fluid">
-                    </div>
                 </div>
             </div>
         </div>
