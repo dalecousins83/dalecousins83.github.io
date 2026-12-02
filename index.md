@@ -639,10 +639,6 @@ permalink: /
 							</ul>
 						</div>
 					</div>
-                    
-					<!-- <div class="text-center"> -->
-                        <!-- <img src="https://via.placeholder.com/400" alt="Placeholder Image" class="img-fluid"> -->
-                    <!-- </div> -->
                 </div>
             </div>
 			
