@@ -63,9 +63,9 @@ permalink: /
         </div>
     </nav>
 
-    <section id="spacer" class="py-5 bg-light">
-	</section>
-    <section id="logo" class="py-5">
+    <!-- section id="spacer" class="py-5 bg-light" -->
+	<!-- /section -->
+    <!-- section id="logo" class="py-5" -->
 	<!-- Spacer -->
 		<div class="container">
             <div class="row">
