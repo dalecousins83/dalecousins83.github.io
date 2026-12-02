@@ -72,7 +72,7 @@ permalink: /
                 <div class="col-lg-12 mx-auto">
 					<p class="text-center">
 						<div class="embed-responsive embed-responsive-16by5 d-flex justify-content-center align-items-center">
-							<img src="logo_blk_v01.png" class="img-fluid" alt="DC Logo" class="d-inline-block align-top mr-2">
+							<img src="/assets/images/logo_blk_v01.png" class="img-fluid" alt="DC Logo" class="d-inline-block align-top mr-2">
 						</div>
 					</p>
 				</div>
