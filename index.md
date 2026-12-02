@@ -556,7 +556,7 @@ permalink: /
             <div class="row">
                 <div class="col-lg-12 mx-auto">
                     <h2 class="text-center mb-4">Leadership</h2>
-                    <h4 class="text-center mb-4">Team Leading</h2>
+                    <h4 class="text-center mb-4">Team Leading</h4>
                     <p class="text-center">I believe in leading by example and learning through sharing knowledge. I have been fortunate enough to lead a number of teams, both small and large, and have found that by building relationships with team members on a personal-level I have been able to help colleagues to develop, and also to improve myself. I pride myself on my ability to communicate clearly and effectively, taking complex requirements and making them understandable and achievable.</p>
 					<br>
 					
